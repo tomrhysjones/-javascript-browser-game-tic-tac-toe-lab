@@ -1,0 +1,66 @@
+body {
+  background-color: gainsboro;
+  font-family: system-ui, sans-serif;
+  margin: 0;
+  padding: 24px;
+}
+
+h1 {
+  margin: 0 0 8px;
+}
+
+#message {
+  margin: 0 0 16px;
+}
+
+.board {
+  display: flex;
+  flex-wrap: wrap;
+  width: 325px;          /* 3x3 grid width */
+  user-select: none;
+}
+
+.sqr {
+  width: 30%;
+  aspect-ratio: 1 / 1;   /* perfect square */
+  border: 3px solid black;
+  font-size: 64px;
+  text-align: center;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sqr:hover {
+  background-color: lightgray;
+  cursor: pointer;
+}
+
+.sqr.disabled:hover {
+  background-color: white;
+  cursor: default;
+}
+
+.status {
+  margin-top: 20px;
+  font-size: 24px;
+}
+
+.restart {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.restart:hover {
+  background-color: lightgray;
+}
+
+.restart:active {
+  background-color: gray;
+  color: white;
+}
+
+/*--------------------------------- End -------------------------------------*/
